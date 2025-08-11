@@ -1,10 +1,11 @@
-# React + Vite
+React + Redux Cart
+Small e-commerce demo I built to practice wiring React to Redux for shared cart state.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+What this is
+Global cart state using Redux Toolkit (createSlice)
 
-Currently, two official plugins are available:
+Components share the same store (<Provider>): ProductList, Cart, CartItem, Header
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Actions: addItem, removeItem, clearCart
 
-# coding-project-template
+Derived values: item count and cart total recalc on every update
